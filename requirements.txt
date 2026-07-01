@@ -1,0 +1,8 @@
+pandas
+nunpy
+matplotlib
+seaborn
+scikit-learn
+joblib
+
+paho-mqtt
